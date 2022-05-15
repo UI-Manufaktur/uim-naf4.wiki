@@ -1,0 +1,1 @@
+Copyright 2017 - 2022 - Ozan Nurettin Süel - [Sicherheitsschmiede](https://www.sicherheitsschmiede.de)
